@@ -1,0 +1,153 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f7f5f0;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #855d1d;
+}
+
+.logo {
+  font-size: 26px;
+  letter-spacing: 2px;
+  font-weight: normal;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2b2b2b;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  max-width: 780px;
+  margin: 70px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #4a4a4a;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: #2b2b2b;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #4a4a4a;
+}
+
+/* Collection Cards */
+.collection {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.collection h3 {
+  font-size: 26px;
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2ddd5;
+  border-radius: 6px;
+  width: 290px;
+  padding: 20px;
+  text-align: left;
+}
+
+.swatch {
+  height: 140px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+/* Color palette blocks inspired by SEIGENSHA */
+.swatch-1 {
+  background: linear-gradient(135deg, #c28b59 50%, #6d787d 50%);
+}
+
+.swatch-2 {
+  background: linear-gradient(135deg, #5d6d58 50%, #ece7dc 50%);
+}
+
+.swatch-3 {
+  background: linear-gradient(135deg, #34445a 50%, #d8cbb8 50%);
+}
+
+.card h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Footer */
+.footer {
+  margin-top: 80px;
+  padding: 24px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #666666;
+  border-top: 1px solid #855d1d;
+}
+
